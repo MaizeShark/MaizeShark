@@ -50,15 +50,15 @@ Curious tinkerer, passionate developer, and lifelong learner. I enjoy exploring 
 <br>
 
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-129%20hrs%2039%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-132%20hrs%209%20mins-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-10.29%20million%20lines%20of%20code-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
-> 📦 728.4 kB Used in GitHub's Storage 
+> 📦 728.5 kB Used in GitHub's Storage 
  > 
-> 🏆 492 Contributions in the Year 2026
+> 🏆 494 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
@@ -69,21 +69,21 @@ Curious tinkerer, passionate developer, and lifelong learner. I enjoy exploring 
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                22 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   02.33 % 
-🌆 Daytime                347 commits         █████████░░░░░░░░░░░░░░░░   36.76 % 
-🌃 Evening                441 commits         ████████████░░░░░░░░░░░░░   46.72 % 
-🌙 Night                  134 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.19 % 
+🌞 Morning                22 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   02.32 % 
+🌆 Daytime                347 commits         █████████░░░░░░░░░░░░░░░░   36.64 % 
+🌃 Evening                444 commits         ████████████░░░░░░░░░░░░░   46.88 % 
+🌙 Night                  134 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.15 % 
 ```
 📅 **I'm Most Productive on Wednesday** 
 
 ```text
-Monday                   102 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.81 % 
-Tuesday                  153 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.21 % 
-Wednesday                195 commits         █████░░░░░░░░░░░░░░░░░░░░   20.66 % 
-Thursday                 78 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   08.26 % 
-Friday                   178 commits         █████░░░░░░░░░░░░░░░░░░░░   18.86 % 
-Saturday                 143 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.15 % 
-Sunday                   95 commits          ███░░░░░░░░░░░░░░░░░░░░░░   10.06 % 
+Monday                   105 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.09 % 
+Tuesday                  153 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.16 % 
+Wednesday                195 commits         █████░░░░░░░░░░░░░░░░░░░░   20.59 % 
+Thursday                 78 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   08.24 % 
+Friday                   178 commits         █████░░░░░░░░░░░░░░░░░░░░   18.80 % 
+Saturday                 143 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.10 % 
+Sunday                   95 commits          ███░░░░░░░░░░░░░░░░░░░░░░   10.03 % 
 ```
 
 
@@ -93,47 +93,48 @@ Sunday                   95 commits          ███░░░░░░░░�
 🕑︎ Time Zone: Europe/Berlin
 
 🔥 Editors: 
-Firefox                  42 hrs 37 mins      █████████████████░░░░░░░░   69.39 % 
-Claude Code              15 hrs 21 mins      ██████░░░░░░░░░░░░░░░░░░░   25.01 % 
-Chrome                   2 hrs 9 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.52 % 
-Opencode Cli             33 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.90 % 
-VS Code                  22 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.61 % 
+Firefox                  39 hrs 43 mins      █████████████████░░░░░░░░   67.28 % 
+Claude Code              13 hrs 14 mins      ██████░░░░░░░░░░░░░░░░░░░   22.42 % 
+Chrome                   2 hrs 12 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.75 % 
+Opencode Cli             1 hr 18 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   02.23 % 
+Copilot                  59 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.68 % 
 
 🐱‍💻 Projects: 
-Nikon                    25 hrs 55 mins      ███████████░░░░░░░░░░░░░░   42.22 % 
-packages                 6 hrs 14 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.15 % 
-memory                   3 hrs 48 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.20 % 
-niclas                   3 hrs 33 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.81 % 
-llmarr                   3 hrs 27 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.62 % 
+Nikon                    19 hrs 4 mins       ████████░░░░░░░░░░░░░░░░░   32.32 % 
+niclas                   6 hrs 8 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.39 % 
+packages                 5 hrs 15 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.91 % 
+MazdaConnect1            5 hrs               ██░░░░░░░░░░░░░░░░░░░░░░░   08.48 % 
+memory                   3 hrs 50 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.50 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 16 hrs 15 mins (26.48%)
+⏱ AI Coding Time: 16 hrs 43 mins (28.33%)
 
-✍️ 43,030 lines written by AI, 124 lines written by hand (99.71% AI-written)
+✍️ 33,698 lines written by AI, 124 lines written by hand (99.63% AI-written)
 
-🔤 11,853,771 Input Tokens, 3,663,008 Output Tokens
+🔤 13,992,342 Input Tokens, 3,464,605 Output Tokens
 
-💵 $460.14 Estimated AI Cost This Week
+💵 $535.22 Estimated AI Cost This Week
 
-🧠 42 AI Sessions, 215 AI Prompts
+🧠 46 AI Sessions, 212 AI Prompts
 
-Opus                     43,440 lines        █████████████████████████   99.74 % 
-Sonnet                   115 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.26 % 
+Opus                     33,789 lines        █████████████████████████   98.71 % 
+Sonnet                   319 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.93 % 
+Code                     82 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   00.24 % 
+GPT                      39 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   00.11 % 
 DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.71% of written lines came from AI
-📚 Verbose Prompter — average 3,556 characters per prompt
+🤖 AI-Driven — 99.63% of written lines came from AI
+📚 Verbose Prompter — average 3,277 characters per prompt
 🔁 Iterative Prompter — average 5 prompts per session
-🚀 High AI Trust — 0.39% of changed lines were hand-edited
+🚀 High AI Trust — 0.49% of changed lines were hand-edited
 ```
 
 
- Last Updated on 30/11/2026 06:09:56 UTC
+ Last Updated on 01/12/2026 14:16:17 UTC
 <!--END_SECTION:waka-->
 </details>
 
