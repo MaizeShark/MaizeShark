@@ -58,7 +58,7 @@ Curious tinkerer, passionate developer, and lifelong learner. I enjoy exploring 
 
 > 📦 827.7 kB Used in GitHub's Storage 
  > 
-> 🏆 506 Contributions in the Year 2026
+> 🏆 507 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
@@ -69,21 +69,21 @@ Curious tinkerer, passionate developer, and lifelong learner. I enjoy exploring 
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                22 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   02.30 % 
-🌆 Daytime                354 commits         █████████░░░░░░░░░░░░░░░░   36.95 % 
-🌃 Evening                448 commits         ████████████░░░░░░░░░░░░░   46.76 % 
-🌙 Night                  134 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.99 % 
+🌞 Morning                22 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   02.29 % 
+🌆 Daytime                354 commits         █████████░░░░░░░░░░░░░░░░   36.91 % 
+🌃 Evening                449 commits         ████████████░░░░░░░░░░░░░   46.82 % 
+🌙 Night                  134 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.97 % 
 ```
 📅 **I'm Most Productive on Wednesday** 
 
 ```text
-Monday                   105 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.96 % 
-Tuesday                  162 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.91 % 
-Wednesday                196 commits         █████░░░░░░░░░░░░░░░░░░░░   20.46 % 
-Thursday                 79 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   08.25 % 
-Friday                   178 commits         █████░░░░░░░░░░░░░░░░░░░░   18.58 % 
-Saturday                 143 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.93 % 
-Sunday                   95 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   09.92 % 
+Monday                   105 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.95 % 
+Tuesday                  162 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.89 % 
+Wednesday                196 commits         █████░░░░░░░░░░░░░░░░░░░░   20.44 % 
+Thursday                 79 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   08.24 % 
+Friday                   179 commits         █████░░░░░░░░░░░░░░░░░░░░   18.67 % 
+Saturday                 143 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.91 % 
+Sunday                   95 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   09.91 % 
 ```
 
 
@@ -93,48 +93,48 @@ Sunday                   95 commits          ██░░░░░░░░░�
 🕑︎ Time Zone: Europe/Berlin
 
 🔥 Editors: 
-Firefox                  33 hrs 17 mins      █████████████████░░░░░░░░   68.81 % 
-Claude Code              8 hrs 15 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.06 % 
-Chrome                   2 hrs 21 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.87 % 
-Opencode Cli             1 hr 8 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   02.35 % 
-VS Code                  1 hr 8 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   02.35 % 
+Firefox                  33 hrs              ██████████████████░░░░░░░   71.65 % 
+Claude Code              6 hrs 56 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.09 % 
+Chrome                   2 hrs 20 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.09 % 
+Opencode Cli             1 hr 8 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   02.47 % 
+Copilot                  1 hr                █░░░░░░░░░░░░░░░░░░░░░░░░   02.20 % 
 
 🐱‍💻 Projects: 
-MazdaConnect1            6 hrs 47 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.04 % 
-niclas                   6 hrs               ███░░░░░░░░░░░░░░░░░░░░░░   12.41 % 
-hearring-aid             5 hrs 42 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.80 % 
-memory                   3 hrs 50 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.93 % 
-llmarr                   3 hrs 38 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.52 % 
+MazdaConnect1            6 hrs 26 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.98 % 
+niclas                   6 hrs 24 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.93 % 
+hearring-aid             5 hrs 42 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.40 % 
+memory                   3 hrs 48 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.27 % 
+moonshine                3 hrs 41 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.02 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 11 hrs 35 mins (23.97%)
+⏱ AI Coding Time: 9 hrs 56 mins (21.58%)
 
-✍️ 25,585 lines written by AI, 16,231 lines written by hand (61.18% AI-written)
+✍️ 20,049 lines written by AI, 16,107 lines written by hand (55.45% AI-written)
 
-🔤 11,076,794 Input Tokens, 2,274,397 Output Tokens
+🔤 9,737,065 Input Tokens, 1,879,372 Output Tokens
 
-💵 $440.42 Estimated AI Cost This Week
+💵 $418.62 Estimated AI Cost This Week
 
-🧠 37 AI Sessions, 152 AI Prompts
+🧠 31 AI Sessions, 119 AI Prompts
 
-Opus                     26,227 lines        █████████████████████████   98.35 % 
-Sonnet                   319 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   01.20 % 
-Code                     82 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   00.31 % 
-GPT                      39 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   00.15 % 
+Opus                     20,743 lines        █████████████████████████   98.10 % 
+Sonnet                   280 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   01.32 % 
+Code                     82 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   00.39 % 
+GPT                      39 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   00.18 % 
 DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-⚖️ Balanced with AI — 61.18% of written lines came from AI
-📚 Verbose Prompter — average 3,227 characters per prompt
+⚖️ Balanced with AI — 55.45% of written lines came from AI
+📚 Verbose Prompter — average 2,112 characters per prompt
 🔁 Iterative Prompter — average 4 prompts per session
-🚀 High AI Trust — 38.61% of changed lines were hand-edited
+🚀 High AI Trust — 44.17% of changed lines were hand-edited
 ```
 
 
- Last Updated on 04/12/2026 12:59:15 UTC
+ Last Updated on 05/12/2026 06:01:55 UTC
 <!--END_SECTION:waka-->
 </details>
 
