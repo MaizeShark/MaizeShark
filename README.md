@@ -50,7 +50,7 @@ Curious tinkerer, passionate developer, and lifelong learner. I enjoy exploring 
 <br>
 
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-139%20hrs%2016%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-141%20hrs%2044%20mins-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-10.29%20million%20lines%20of%20code-blue?style=flat)
 
@@ -93,48 +93,48 @@ Sunday                   95 commits          ██░░░░░░░░░�
 🕑︎ Time Zone: Europe/Berlin
 
 🔥 Editors: 
-Firefox                  35 hrs 22 mins      █████████████████░░░░░░░░   69.07 % 
-Claude Code              9 hrs 9 mins        ████░░░░░░░░░░░░░░░░░░░░░   17.88 % 
-Chrome                   2 hrs 59 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.84 % 
-Opencode Cli             1 hr 3 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   02.08 % 
-Copilot                  1 hr                ░░░░░░░░░░░░░░░░░░░░░░░░░   01.98 % 
+Firefox                  32 hrs 30 mins      ████████████████░░░░░░░░░   65.84 % 
+Claude Code              10 hrs 17 mins      █████░░░░░░░░░░░░░░░░░░░░   20.86 % 
+Chrome                   2 hrs 59 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.06 % 
+Copilot                  1 hr                █░░░░░░░░░░░░░░░░░░░░░░░░   02.06 % 
+Opencode Cli             56 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.91 % 
 
 🐱‍💻 Projects: 
-MazdaConnect1            6 hrs 11 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.08 % 
-niclas                   5 hrs 55 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.58 % 
-hearring-aid             5 hrs 42 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.15 % 
-memory                   3 hrs 48 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.43 % 
-moonshine                3 hrs 41 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.21 % 
+reps-android             6 hrs 38 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.46 % 
+MazdaConnect1            6 hrs 3 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.29 % 
+hearring-aid             5 hrs 42 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.57 % 
+niclas                   5 hrs 16 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.69 % 
+moonshine                3 hrs 41 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.48 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 12 hrs 4 mins (23.58%)
+⏱ AI Coding Time: 13 hrs 5 mins (26.53%)
 
-✍️ 35,024 lines written by AI, 16,107 lines written by hand (68.5% AI-written)
+✍️ 38,191 lines written by AI, 16,107 lines written by hand (70.34% AI-written)
 
-🔤 11,694,706 Input Tokens, 2,488,186 Output Tokens
+🔤 12,468,110 Input Tokens, 2,591,558 Output Tokens
 
-💵 $466.29 Estimated AI Cost This Week
+💵 $480.11 Estimated AI Cost This Week
 
-🧠 32 AI Sessions, 146 AI Prompts
+🧠 25 AI Sessions, 153 AI Prompts
 
-Opus                     35,743 lines        █████████████████████████   98.92 % 
-Sonnet                   270 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.75 % 
-Code                     82 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   00.23 % 
-GPT                      39 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   00.11 % 
+Opus                     39,031 lines        █████████████████████████   99.15 % 
+Sonnet                   215 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.55 % 
+Code                     82 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   00.21 % 
+GPT                      39 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   00.10 % 
 DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 68.5% of written lines came from AI
-📚 Verbose Prompter — average 2,321 characters per prompt
-🔁 Iterative Prompter — average 5 prompts per session
-🚀 High AI Trust — 31.33% of changed lines were hand-edited
+🤖 AI-Driven — 70.34% of written lines came from AI
+📄 Detailed Prompter — average 1,461 characters per prompt
+🔁 Iterative Prompter — average 6 prompts per session
+🚀 High AI Trust — 29.48% of changed lines were hand-edited
 ```
 
 
- Last Updated on 06/12/2026 05:50:07 UTC
+ Last Updated on 07/12/2026 06:12:13 UTC
 <!--END_SECTION:waka-->
 </details>
 
