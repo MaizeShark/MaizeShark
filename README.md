@@ -50,9 +50,9 @@ Curious tinkerer, passionate developer, and lifelong learner. I enjoy exploring 
 <br>
 
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-141%20hrs%2044%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-145%20hrs%2015%20mins-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-10.29%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-10.71%20million%20lines%20of%20code-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
@@ -69,21 +69,21 @@ Curious tinkerer, passionate developer, and lifelong learner. I enjoy exploring 
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                22 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   02.29 % 
-🌆 Daytime                354 commits         █████████░░░░░░░░░░░░░░░░   36.88 % 
-🌃 Evening                450 commits         ████████████░░░░░░░░░░░░░   46.88 % 
-🌙 Night                  134 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.96 % 
+🌞 Morning                23 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   02.34 % 
+🌆 Daytime                365 commits         █████████░░░░░░░░░░░░░░░░   37.06 % 
+🌃 Evening                463 commits         ████████████░░░░░░░░░░░░░   47.01 % 
+🌙 Night                  134 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.60 % 
 ```
 📅 **I'm Most Productive on Wednesday** 
 
 ```text
-Monday                   105 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.94 % 
-Tuesday                  162 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.88 % 
-Wednesday                196 commits         █████░░░░░░░░░░░░░░░░░░░░   20.42 % 
-Thursday                 79 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   08.23 % 
-Friday                   179 commits         █████░░░░░░░░░░░░░░░░░░░░   18.65 % 
-Saturday                 144 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.00 % 
-Sunday                   95 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   09.90 % 
+Monday                   113 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.47 % 
+Tuesday                  164 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.65 % 
+Wednesday                199 commits         █████░░░░░░░░░░░░░░░░░░░░   20.20 % 
+Thursday                 80 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   08.12 % 
+Friday                   186 commits         █████░░░░░░░░░░░░░░░░░░░░   18.88 % 
+Saturday                 147 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.92 % 
+Sunday                   96 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   09.75 % 
 ```
 
 
@@ -93,48 +93,48 @@ Sunday                   95 commits          ██░░░░░░░░░�
 🕑︎ Time Zone: Europe/Berlin
 
 🔥 Editors: 
-Firefox                  32 hrs 30 mins      ████████████████░░░░░░░░░   65.84 % 
-Claude Code              10 hrs 17 mins      █████░░░░░░░░░░░░░░░░░░░░   20.86 % 
-Chrome                   2 hrs 59 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.06 % 
-Copilot                  1 hr                █░░░░░░░░░░░░░░░░░░░░░░░░   02.06 % 
-Opencode Cli             56 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.91 % 
+Firefox                  35 hrs 2 mins       ██████████████████░░░░░░░   72.07 % 
+Claude Code              9 hrs 35 mins       █████░░░░░░░░░░░░░░░░░░░░   19.72 % 
+Chrome                   2 hrs 53 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.95 % 
+VS Code                  45 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.57 % 
+Opencode Cli             16 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.56 % 
 
 🐱‍💻 Projects: 
-reps-android             6 hrs 38 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.46 % 
-MazdaConnect1            6 hrs 3 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.29 % 
-hearring-aid             5 hrs 42 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.57 % 
-niclas                   5 hrs 16 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.69 % 
-moonshine                3 hrs 41 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.48 % 
+reps-android             9 hrs 11 mins       █████░░░░░░░░░░░░░░░░░░░░   18.90 % 
+hearring-aid             5 hrs 42 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.75 % 
+TechniSat-S1             4 hrs 9 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.57 % 
+moonshine                3 hrs 41 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.60 % 
+AirReps                  3 hrs 40 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.56 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 13 hrs 5 mins (26.53%)
+⏱ AI Coding Time: 9 hrs 53 mins (20.37%)
 
-✍️ 38,191 lines written by AI, 16,107 lines written by hand (70.34% AI-written)
+✍️ 39,233 lines written by AI, 16,107 lines written by hand (70.89% AI-written)
 
-🔤 12,468,110 Input Tokens, 2,591,558 Output Tokens
+🔤 9,586,081 Input Tokens, 2,257,582 Output Tokens
 
-💵 $480.11 Estimated AI Cost This Week
+💵 $412.30 Estimated AI Cost This Week
 
-🧠 25 AI Sessions, 153 AI Prompts
+🧠 20 AI Sessions, 133 AI Prompts
 
-Opus                     39,031 lines        █████████████████████████   99.15 % 
-Sonnet                   215 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.55 % 
-Code                     82 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   00.21 % 
-GPT                      39 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   00.10 % 
+Opus                     40,399 lines        █████████████████████████   99.97 % 
+Sonnet                   11 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   00.03 % 
+Code                     1 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 70.34% of written lines came from AI
-📄 Detailed Prompter — average 1,461 characters per prompt
-🔁 Iterative Prompter — average 6 prompts per session
-🚀 High AI Trust — 29.48% of changed lines were hand-edited
+🤖 AI-Driven — 70.89% of written lines came from AI
+📚 Verbose Prompter — average 1,595 characters per prompt
+🔁 Iterative Prompter — average 7 prompts per session
+🚀 High AI Trust — 28.94% of changed lines were hand-edited
 ```
 
 
- Last Updated on 07/12/2026 06:12:13 UTC
+ Last Updated on 08/12/2026 09:50:34 UTC
 <!--END_SECTION:waka-->
 </details>
 
