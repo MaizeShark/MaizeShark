@@ -50,15 +50,15 @@ Curious tinkerer, passionate developer, and lifelong learner. I enjoy exploring 
 <br>
 
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-146%20hrs%2057%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-149%20hrs%207%20mins-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-10.71%20million%20lines%20of%20code-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
-> 📦 827.8 kB Used in GitHub's Storage 
+> 📦 828.7 kB Used in GitHub's Storage 
  > 
-> 🏆 509 Contributions in the Year 2026
+> 🏆 512 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
@@ -69,21 +69,21 @@ Curious tinkerer, passionate developer, and lifelong learner. I enjoy exploring 
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                23 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   02.34 % 
-🌆 Daytime                365 commits         █████████░░░░░░░░░░░░░░░░   37.09 % 
-🌃 Evening                462 commits         ████████████░░░░░░░░░░░░░   46.95 % 
-🌙 Night                  134 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.62 % 
+🌞 Morning                23 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   02.33 % 
+🌆 Daytime                365 commits         █████████░░░░░░░░░░░░░░░░   36.98 % 
+🌃 Evening                465 commits         ████████████░░░░░░░░░░░░░   47.11 % 
+🌙 Night                  134 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.58 % 
 ```
 📅 **I'm Most Productive on Wednesday** 
 
 ```text
-Monday                   112 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.38 % 
-Tuesday                  164 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.67 % 
-Wednesday                199 commits         █████░░░░░░░░░░░░░░░░░░░░   20.22 % 
-Thursday                 80 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   08.13 % 
-Friday                   186 commits         █████░░░░░░░░░░░░░░░░░░░░   18.90 % 
-Saturday                 147 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.94 % 
-Sunday                   96 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   09.76 % 
+Monday                   112 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.35 % 
+Tuesday                  164 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.62 % 
+Wednesday                199 commits         █████░░░░░░░░░░░░░░░░░░░░   20.16 % 
+Thursday                 83 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   08.41 % 
+Friday                   186 commits         █████░░░░░░░░░░░░░░░░░░░░   18.84 % 
+Saturday                 147 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.89 % 
+Sunday                   96 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   09.73 % 
 ```
 
 
@@ -93,34 +93,34 @@ Sunday                   96 commits          ██░░░░░░░░░�
 🕑︎ Time Zone: Europe/Berlin
 
 🔥 Editors: 
-Firefox                  30 hrs 12 mins      █████████████████░░░░░░░░   67.73 % 
-Claude Code              7 hrs 58 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.88 % 
-Opencode Cli             3 hrs 5 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.93 % 
-Chrome                   3 hrs               ██░░░░░░░░░░░░░░░░░░░░░░░   06.73 % 
-OpenCode                 14 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.53 % 
+Firefox                  31 hrs 40 mins      █████████████████░░░░░░░░   69.90 % 
+Claude Code              7 hrs 29 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.53 % 
+Opencode Cli             3 hrs 5 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.82 % 
+Chrome                   2 hrs 44 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.04 % 
+OpenCode                 14 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.52 % 
 
 🐱‍💻 Projects: 
-reps-android             9 hrs 11 mins       █████░░░░░░░░░░░░░░░░░░░░   20.59 % 
-DigitS1-Vuln             5 hrs 27 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.25 % 
-TechniSat-S1             4 hrs 41 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.51 % 
-AirReps                  3 hrs 40 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.24 % 
-moonshine                3 hrs 39 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.21 % 
+reps-android             9 hrs 11 mins       █████░░░░░░░░░░░░░░░░░░░░   20.27 % 
+DigitS1-Vuln             5 hrs 27 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.06 % 
+niclas                   4 hrs 42 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.40 % 
+TechniSat-S1             4 hrs 41 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.34 % 
+AirReps                  3 hrs 40 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.10 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 11 hrs 23 mins (25.54%)
+⏱ AI Coding Time: 10 hrs 54 mins (24.07%)
 
-✍️ 34,331 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 30,207 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 12,401,051 Input Tokens, 2,637,099 Output Tokens
+🔤 12,116,353 Input Tokens, 2,467,803 Output Tokens
 
-💵 $417.81 Estimated AI Cost This Week
+💵 $407.51 Estimated AI Cost This Week
 
-🧠 24 AI Sessions, 124 AI Prompts
+🧠 24 AI Sessions, 122 AI Prompts
 
-Opus                     34,507 lines        █████████████████████████   100.00 % 
+Opus                     30,378 lines        █████████████████████████   100.00 % 
 DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Code                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Sonnet                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
@@ -128,13 +128,13 @@ Qwen                     0 lines             ░░░░░░░░░░░�
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📚 Verbose Prompter — average 1,781 characters per prompt
+📚 Verbose Prompter — average 1,610 characters per prompt
 🔁 Iterative Prompter — average 5 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
 
- Last Updated on 10/12/2026 13:00:37 UTC
+ Last Updated on 11/12/2026 13:41:43 UTC
 <!--END_SECTION:waka-->
 </details>
 
