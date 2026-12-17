@@ -23,7 +23,7 @@
 Curious tinkerer, passionate developer, and lifelong learner. I enjoy exploring **Linux, Open Source, Reverse Engineering, 3D printing**, and **PCB design**.
 
 - 🌱 **Learning:** Advanced PCB design (KiCad) & Rust
-- 📫 **Contact:** [niclaseisenhut@gmail.com](mailto:niclaseisenhut@gmail.com) or Discord (``maizeshark``)
+- 📫 **Contact:** [niclas@hut9.de](mailto:niclas@hut9.de) or Discord (``maizeshark``)
 
 ---
 
@@ -32,8 +32,8 @@ Curious tinkerer, passionate developer, and lifelong learner. I enjoy exploring 
 <div align="center">
 
   <!-- Hardware Badges -->
-  <img src="https://img.shields.io/badge/ThinkPad_T480-i5--8350U_|_24GB_RAM_|_Debian_13_Plasma-cba6f7?style=for-the-badge&logo=thinkpad&logoColor=white&labelColor=1e1e2e" alt="Laptop"/>
-  <img src="https://img.shields.io/badge/Desktop-i7--6700K_|_24GB_RAM_|_RTX_4060_|_Fedora_Niri-cba6f7?style=for-the-badge&logo=intel&logoColor=white&labelColor=1e1e2e" alt="Desktop"/>
+  <img src="https://img.shields.io/badge/ThinkPad_T480-i5--8350U_|_24GB_RAM_|_Ultramarine_45_Niri-cba6f7?style=for-the-badge&logo=thinkpad&logoColor=white&labelColor=1e1e2e" alt="Laptop"/>
+  <img src="https://img.shields.io/badge/Desktop-i7--6700K_|_24GB_RAM_|_RTX_4060_|_Fedora_45_Niri-cba6f7?style=for-the-badge&logo=intel&logoColor=white&labelColor=1e1e2e" alt="Desktop"/>
   
   <br><br>
 
