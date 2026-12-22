@@ -50,15 +50,15 @@ Curious tinkerer, passionate developer, and lifelong learner. I enjoy exploring 
 <br>
 
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-171%20hrs%205%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-172%20hrs%2031%20mins-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-10.74%20million%20lines%20of%20code-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
-> 📦 832.6 kB Used in GitHub's Storage 
+> 📦 832.7 kB Used in GitHub's Storage 
  > 
-> 🏆 528 Contributions in the Year 2026
+> 🏆 529 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
@@ -70,20 +70,20 @@ Curious tinkerer, passionate developer, and lifelong learner. I enjoy exploring 
 
 ```text
 🌞 Morning                25 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   02.48 % 
-🌆 Daytime                367 commits         █████████░░░░░░░░░░░░░░░░   36.44 % 
-🌃 Evening                477 commits         ████████████░░░░░░░░░░░░░   47.37 % 
-🌙 Night                  138 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.70 % 
+🌆 Daytime                367 commits         █████████░░░░░░░░░░░░░░░░   36.41 % 
+🌃 Evening                478 commits         ████████████░░░░░░░░░░░░░   47.42 % 
+🌙 Night                  138 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.69 % 
 ```
 📅 **I'm Most Productive on Wednesday** 
 
 ```text
-Monday                   121 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.02 % 
-Tuesday                  165 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.39 % 
-Wednesday                200 commits         █████░░░░░░░░░░░░░░░░░░░░   19.86 % 
-Thursday                 85 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   08.44 % 
-Friday                   186 commits         █████░░░░░░░░░░░░░░░░░░░░   18.47 % 
-Saturday                 148 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.70 % 
-Sunday                   102 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.13 % 
+Monday                   122 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.10 % 
+Tuesday                  165 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.37 % 
+Wednesday                200 commits         █████░░░░░░░░░░░░░░░░░░░░   19.84 % 
+Thursday                 85 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   08.43 % 
+Friday                   186 commits         █████░░░░░░░░░░░░░░░░░░░░   18.45 % 
+Saturday                 148 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.68 % 
+Sunday                   102 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.12 % 
 ```
 
 
@@ -93,48 +93,48 @@ Sunday                   102 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Europe/Berlin
 
 🔥 Editors: 
-Firefox                  22 hrs 58 mins      ███████████████░░░░░░░░░░   59.89 % 
-Claude Code              12 hrs 35 mins      ████████░░░░░░░░░░░░░░░░░   32.83 % 
-Chrome                   2 hrs 25 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.34 % 
-OpenCode                 17 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.75 % 
-VS Code                  2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.13 % 
+Firefox                  26 hrs 44 mins      ███████████████░░░░░░░░░░   59.78 % 
+Claude Code              14 hrs 23 mins      ████████░░░░░░░░░░░░░░░░░   32.16 % 
+Chrome                   2 hrs 57 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.62 % 
+OpenCode                 17 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.65 % 
+Opencode Cli             14 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.54 % 
 
 🐱‍💻 Projects: 
-Nikon-GPS                5 hrs 10 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.47 % 
-wordcraft                4 hrs 45 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.40 % 
-niclas                   4 hrs 39 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.13 % 
-logs                     2 hrs 52 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.49 % 
-Nikon                    2 hrs 26 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.38 % 
+Nikon-GPS                5 hrs 10 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.55 % 
+wordcraft                4 hrs 45 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.63 % 
+niclas                   4 hrs 14 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.48 % 
+TeslaMCU                 3 hrs 38 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.15 % 
+panasonic-tx-jz980-reveng3 hrs 10 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.09 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 12 hrs 54 mins (33.64%)
+⏱ AI Coding Time: 14 hrs 56 mins (33.41%)
 
-✍️ 16,356 lines written by AI, 293 lines written by hand (98.24% AI-written)
+✍️ 18,270 lines written by AI, 293 lines written by hand (98.42% AI-written)
 
-🔤 8,377,213 Input Tokens, 1,825,381 Output Tokens
+🔤 11,416,429 Input Tokens, 2,337,525 Output Tokens
 
-💵 $151.32 Estimated AI Cost This Week
+💵 $208.35 Estimated AI Cost This Week
 
-🧠 31 AI Sessions, 180 AI Prompts
+🧠 37 AI Sessions, 207 AI Prompts
 
-Opus                     12,523 lines        ███████████████████░░░░░░   76.51 % 
-Sonnet                   3,844 lines         ██████░░░░░░░░░░░░░░░░░░░   23.49 % 
+Opus                     13,368 lines        ██████████████████░░░░░░░   73.08 % 
+Sonnet                   4,924 lines         ███████░░░░░░░░░░░░░░░░░░   26.92 % 
+DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Code                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-Qwen                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 98.24% of written lines came from AI
-📚 Verbose Prompter — average 2,140 characters per prompt
+🤖 AI-Driven — 98.42% of written lines came from AI
+📄 Detailed Prompter — average 816 characters per prompt
 🔁 Iterative Prompter — average 6 prompts per session
-🚀 High AI Trust — 2.15% of changed lines were hand-edited
+🚀 High AI Trust — 1.93% of changed lines were hand-edited
 ```
 
 
- Last Updated on 21/12/2026 03:59:34 UTC
+ Last Updated on 22/12/2026 05:35:11 UTC
 <!--END_SECTION:waka-->
 </details>
 
