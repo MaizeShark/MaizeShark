@@ -50,7 +50,7 @@ Curious tinkerer, passionate developer, and lifelong learner. I enjoy exploring 
 <br>
 
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-182%20hrs%2044%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-186%20hrs%2058%20mins-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-10.74%20million%20lines%20of%20code-blue?style=flat)
 
@@ -93,48 +93,48 @@ Sunday                   102 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Europe/Berlin
 
 🔥 Editors: 
-Firefox                  31 hrs 28 mins      █████████████░░░░░░░░░░░░   53.17 % 
-Claude Code              22 hrs 45 mins      ██████████░░░░░░░░░░░░░░░   38.46 % 
-Chrome                   2 hrs 22 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.00 % 
-OpenCode                 1 hr 24 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   02.38 % 
-Opencode Cli             1 hr 3 mins         ░░░░░░░░░░░░░░░░░░░░░░░░░   01.79 % 
+Firefox                  29 hrs 5 mins       █████████████░░░░░░░░░░░░   51.60 % 
+Claude Code              23 hrs 13 mins      ██████████░░░░░░░░░░░░░░░   41.20 % 
+Chrome                   1 hr 29 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   02.65 % 
+OpenCode                 1 hr 24 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   02.50 % 
+Opencode Cli             1 hr 2 mins         ░░░░░░░░░░░░░░░░░░░░░░░░░   01.85 % 
 
 🐱‍💻 Projects: 
-TeslaMCU                 11 hrs 4 mins       █████░░░░░░░░░░░░░░░░░░░░   18.70 % 
-Nikon-GPS                5 hrs 10 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.73 % 
-niclas                   4 hrs 58 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.41 % 
-wordcraft                4 hrs 45 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.04 % 
-panasonic-tx-jz980-reveng3 hrs 10 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.36 % 
+TeslaMCU                 14 hrs 6 mins       ██████░░░░░░░░░░░░░░░░░░░   25.03 % 
+niclas                   4 hrs 55 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.75 % 
+Nikon-GPS                4 hrs 35 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.16 % 
+panasonic-tx-jz980-reveng3 hrs 10 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.63 % 
+logs                     2 hrs 52 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.10 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 25 hrs 15 mins (42.69%)
+⏱ AI Coding Time: 25 hrs 42 mins (45.61%)
 
-✍️ 22,934 lines written by AI, 293 lines written by hand (98.74% AI-written)
+✍️ 20,552 lines written by AI, 293 lines written by hand (98.59% AI-written)
 
-🔤 18,403,591 Input Tokens, 4,857,183 Output Tokens
+🔤 17,694,994 Input Tokens, 4,997,435 Output Tokens
 
-💵 $561.46 Estimated AI Cost This Week
+💵 $611.35 Estimated AI Cost This Week
 
-🧠 44 AI Sessions, 272 AI Prompts
+🧠 39 AI Sessions, 259 AI Prompts
 
-Opus                     18,093 lines        ███████████████████░░░░░░   77.96 % 
-Sonnet                   5,115 lines         ██████░░░░░░░░░░░░░░░░░░░   22.04 % 
+Opus                     19,554 lines        ███████████████████████░░   93.11 % 
+Sonnet                   1,446 lines         ██░░░░░░░░░░░░░░░░░░░░░░░   06.89 % 
 Savant                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Code                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 98.74% of written lines came from AI
-📄 Detailed Prompter — average 1,140 characters per prompt
-🔁 Iterative Prompter — average 6 prompts per session
-🚀 High AI Trust — 1.53% of changed lines were hand-edited
+🤖 AI-Driven — 98.59% of written lines came from AI
+📄 Detailed Prompter — average 1,120 characters per prompt
+🔁 Iterative Prompter — average 7 prompts per session
+🚀 High AI Trust — 1.69% of changed lines were hand-edited
 ```
 
 
- Last Updated on 24/12/2026 04:55:56 UTC
+ Last Updated on 25/12/2026 04:41:03 UTC
 <!--END_SECTION:waka-->
 </details>
 
