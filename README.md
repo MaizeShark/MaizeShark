@@ -41,7 +41,7 @@ Curious tinkerer, passionate developer, and lifelong learner.
 <br>
 
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-203%20hrs%2032%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-205%20hrs%2028%20mins-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-10.83%20million%20lines%20of%20code-blue?style=flat)
 
@@ -49,7 +49,7 @@ Curious tinkerer, passionate developer, and lifelong learner.
 
 > 📦 834.5 kB Used in GitHub's Storage 
  > 
-> 🏆 679 Contributions in the Year 2026
+> 🏆 0 Contributions in the Year 2027
  > 
 > 💼 Opted to Hire
  > 
@@ -84,48 +84,48 @@ Sunday                   102 commits         ██░░░░░░░░░�
 🕑︎ Time Zone: Europe/Berlin
 
 🔥 Editors: 
-Firefox                  30 hrs 39 mins      ████████████████░░░░░░░░░   62.10 % 
-Claude Code              16 hrs 58 mins      █████████░░░░░░░░░░░░░░░░   34.38 % 
-Opencode Cli             1 hr 17 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   02.60 % 
-Chrome                   12 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.43 % 
-Copilot CLI              12 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.41 % 
+Firefox                  31 hrs 20 mins      ████████████████░░░░░░░░░   62.45 % 
+Claude Code              15 hrs 26 mins      ████████░░░░░░░░░░░░░░░░░   30.77 % 
+Opencode Cli             1 hr 59 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.97 % 
+Codex Vscode             35 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.18 % 
+OpenCode                 20 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.69 % 
 
 🐱‍💻 Projects: 
-TeslaMCU                 16 hrs 52 mins      █████████░░░░░░░░░░░░░░░░   34.17 % 
-tesla-hw25-reverse-engine6 hrs 40 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.51 % 
-client                   3 hrs 5 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.26 % 
-panasonic-tx-jz980-reveng2 hrs 55 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.93 % 
-ebayMCU                  2 hrs 9 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.36 % 
+TeslaMCU                 14 hrs 24 mins      ███████░░░░░░░░░░░░░░░░░░   28.73 % 
+tesla-hw25-reverse-engine6 hrs 40 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.29 % 
+tx2hax                   3 hrs 27 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.89 % 
+client                   3 hrs 5 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.16 % 
+panasonic-tx-jz980-reveng2 hrs 55 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.84 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 18 hrs 30 mins (37.47%)
+⏱ AI Coding Time: 18 hrs 36 mins (37.09%)
 
-✍️ 11,904 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 11,146 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 12,732,157 Input Tokens, 3,559,732 Output Tokens
+🔤 16,108,151 Input Tokens, 4,555,760 Output Tokens
 
-💵 $600.60 Estimated AI Cost This Week
+💵 $970.95 Estimated AI Cost This Week
 
-🧠 44 AI Sessions, 194 AI Prompts
+🧠 66 AI Sessions, 245 AI Prompts
 
-Opus                     12,540 lines        █████████████████████████   99.12 % 
-Sonnet                   99 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   00.78 % 
-GPT                      12 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   00.09 % 
+Opus                     11,201 lines        ████████████████████████░   94.86 % 
+GPT                      544 lines           █░░░░░░░░░░░░░░░░░░░░░░░░   04.61 % 
+Sonnet                   63 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   00.53 % 
 DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-Savant                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+GLM                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📄 Detailed Prompter — average 1,279 characters per prompt
+📚 Verbose Prompter — average 2,017 characters per prompt
 🔁 Iterative Prompter — average 4 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
 
- Last Updated on 31/12/2026 05:02:58 UTC
+ Last Updated on 01/01/2027 05:24:36 UTC
 <!--END_SECTION:waka-->
 </details>
 
